@@ -1,10 +1,10 @@
 {
   "schema": "smt-cot-metrics/1",
   "title": "Safe Move Tulsa monthly performance",
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-05",
   "from": "2025-03-28",
-  "to": "2026-12-04",
-  "generated": "2026-12-04",
+  "to": "2026-12-05",
+  "generated": "2026-12-05",
   "ruleVersion": "2026-10-24",
   "metrics": [
     {
