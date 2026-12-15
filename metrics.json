@@ -1,18 +1,18 @@
 {
   "schema": "smt-cot-metrics/1",
   "title": "Safe Move Tulsa monthly performance",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "from": "2025-03-28",
-  "to": "2026-12-14",
-  "generated": "2026-12-14",
+  "to": "2026-12-15",
+  "generated": "2026-12-15",
   "ruleVersion": "2026-10-24",
   "metrics": [
     {
       "id": "resolution.people",
       "label": "People who exit homelessness",
-      "value": 996,
+      "value": 1001,
       "unit": "people",
-      "count": 996,
+      "count": 1001,
       "denominator": null,
       "definition": "Unique people with a success from the streets downtown, an encampment or a shelter. A person counts one time."
     },
@@ -28,28 +28,28 @@
     {
       "id": "resolution.goal_progress_pct",
       "label": "Progress to the goal",
-      "value": 76.6,
+      "value": 77,
       "unit": "percent",
-      "count": 996,
+      "count": 1001,
       "denominator": 1300,
       "definition": "People who exit homelessness, divided by the goal."
     },
     {
       "id": "durability.returned_pct",
       "label": "Returned to homelessness within 12 months after a success",
-      "value": 5.1,
+      "value": 5.2,
       "unit": "percent",
-      "count": 51,
-      "denominator": 996,
+      "count": 52,
+      "denominator": 1001,
       "definition": "People with a return in the 12 months after their success, divided by all people who exit homelessness."
     },
     {
       "id": "durability.returned_people",
       "label": "People who returned",
-      "value": 51,
+      "value": 52,
       "unit": "people",
-      "count": 51,
-      "denominator": 996,
+      "count": 52,
+      "denominator": 1001,
       "definition": "People with a return in the 12 months after their success."
     },
     {
@@ -136,9 +136,9 @@
     {
       "id": "source.encampments.people",
       "label": "From encampments",
-      "value": 252,
+      "value": 253,
       "unit": "people",
-      "count": 252,
+      "count": 253,
       "denominator": null,
       "definition": "People with an outreach success from Safe Move Tulsa Outreach at an encampment elsewhere."
     },
@@ -147,8 +147,8 @@
       "label": "From encampments: Subsidy + stabilization",
       "value": 99.6,
       "unit": "percent",
-      "count": 251,
-      "denominator": 252,
+      "count": 252,
+      "denominator": 253,
       "definition": "People with no Safe Move Rapid Exit beside the outreach exit, divided by the people in the box."
     },
     {
@@ -157,15 +157,15 @@
       "value": 0.4,
       "unit": "percent",
       "count": 1,
-      "denominator": 252,
+      "denominator": 253,
       "definition": "People with a Safe Move Rapid Exit beside the outreach exit, divided by the people in the box."
     },
     {
       "id": "source.shelter.people",
       "label": "From shelter",
-      "value": 672,
+      "value": 676,
       "unit": "people",
-      "count": 672,
+      "count": 676,
       "denominator": null,
       "definition": "People whose last emergency shelter exit is a success: from a Tulsa Day Center ES (not HCHV), a Salvation Army ES, a John 3:16 ES or the CREOKS winter shelter, to a listed destination."
     },
@@ -175,7 +175,7 @@
       "value": 0,
       "unit": "percent",
       "count": 0,
-      "denominator": 672,
+      "denominator": 676,
       "definition": "People who moved in, on or after the shelter exit, at an RRH project whose name ends SMT Shelter to Housing, divided by the shelter successes."
     },
     {
@@ -183,17 +183,17 @@
       "label": "From shelter: Rapid exit",
       "value": 100,
       "unit": "percent",
-      "count": 672,
-      "denominator": 672,
+      "count": 676,
+      "denominator": 676,
       "definition": "The other shelter successes, divided by the shelter successes."
     },
     {
       "id": "rapid_shelter.people",
       "label": "Rapid exits from shelter",
-      "value": 672,
+      "value": 676,
       "unit": "people",
-      "count": 672,
-      "denominator": 672,
+      "count": 676,
+      "denominator": 676,
       "definition": "Shelter successes with no SMT Shelter to Housing move-in."
     },
     {
@@ -201,17 +201,17 @@
       "label": "Rapid exits from shelter",
       "value": 100,
       "unit": "percent",
-      "count": 672,
-      "denominator": 672,
+      "count": 676,
+      "denominator": 676,
       "definition": "Rapid exits from shelter, divided by the shelter successes."
     },
     {
       "id": "rapid_shelter.shared_housing_pct",
       "label": "Rapid exits from shelter: Shared housing",
-      "value": 8.3,
+      "value": 8.4,
       "unit": "percent",
-      "count": 56,
-      "denominator": 672,
+      "count": 57,
+      "denominator": 676,
       "definition": "A 1 in the sharedhousing column of the enrollments file."
     },
     {
@@ -219,35 +219,35 @@
       "label": "Rapid exits from shelter: Return to family/friends",
       "value": 30.2,
       "unit": "percent",
-      "count": 203,
-      "denominator": 672,
+      "count": 204,
+      "denominator": 676,
       "definition": "Not shared housing, and an exit to family or friends."
     },
     {
       "id": "rapid_shelter.independent_housing_pct",
       "label": "Rapid exits from shelter: Independent housing",
-      "value": 61.5,
+      "value": 61.4,
       "unit": "percent",
-      "count": 413,
-      "denominator": 672,
+      "count": 415,
+      "denominator": 676,
       "definition": "All other rapid exits from shelter."
     },
     {
       "id": "durability_bar.all.returning_pct",
       "label": "All SMT exits: returning",
-      "value": 5.1,
+      "value": 5.2,
       "unit": "percent",
-      "count": 51,
-      "denominator": 996,
+      "count": 52,
+      "denominator": 1001,
       "definition": "People in this group with a return in the 12 months after their success, divided by the group."
     },
     {
       "id": "durability_bar.all.not_returning_pct",
       "label": "All SMT exits: not returning",
-      "value": 94.9,
+      "value": 94.8,
       "unit": "percent",
-      "count": 945,
-      "denominator": 996,
+      "count": 949,
+      "denominator": 1001,
       "definition": "The rest of the group."
     },
     {
@@ -262,19 +262,19 @@
     {
       "id": "durability_bar.subsidy_stabilization.returning_pct",
       "label": "Subsidy + stabilization exits: returning",
-      "value": 7.8,
+      "value": 7.7,
       "unit": "percent",
       "count": 25,
-      "denominator": 322,
+      "denominator": 323,
       "definition": "People in this group with a return in the 12 months after their success, divided by the group."
     },
     {
       "id": "durability_bar.subsidy_stabilization.not_returning_pct",
       "label": "Subsidy + stabilization exits: not returning",
-      "value": 92.2,
+      "value": 92.3,
       "unit": "percent",
-      "count": 297,
-      "denominator": 322,
+      "count": 298,
+      "denominator": 323,
       "definition": "The rest of the group."
     },
     {
@@ -289,19 +289,19 @@
     {
       "id": "durability_bar.rapid.returning_pct",
       "label": "Rapid exits: returning",
-      "value": 3.9,
+      "value": 4,
       "unit": "percent",
-      "count": 26,
-      "denominator": 674,
+      "count": 27,
+      "denominator": 678,
       "definition": "People in this group with a return in the 12 months after their success, divided by the group."
     },
     {
       "id": "durability_bar.rapid.not_returning_pct",
       "label": "Rapid exits: not returning",
-      "value": 96.1,
+      "value": 96,
       "unit": "percent",
-      "count": 648,
-      "denominator": 674,
+      "count": 651,
+      "denominator": 678,
       "definition": "The rest of the group."
     },
     {
