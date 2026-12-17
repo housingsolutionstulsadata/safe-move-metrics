@@ -312,6 +312,15 @@
       "count": null,
       "denominator": null,
       "definition": "The share returning must be less than this."
+    },
+    {
+      "id": "source.outreach.people",
+      "label": "From outreach",
+      "value": 325,
+      "unit": "people",
+      "count": 325,
+      "denominator": null,
+      "definition": "People with an outreach success from Safe Move Tulsa Outreach: from streets/downtown and from encampments together."
     }
   ]
 }
